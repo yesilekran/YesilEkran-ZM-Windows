@@ -8,10 +8,11 @@
 - İndicator Taraması tüm zaman dilimlerinde
 - Tradingview'e göre 10 kat hızlı arayüz
 
-Pine Script v6 grafik ve indikatör çalışma ortamı. Matriks (Ziraat),
-Binance, demo verisi veya CSV dosyaları üzerinden fiyat grafikleri
-görüntüleyebilir; Pine Script kodlarını düzenleyip çalıştırabilir ve
-izleme listelerindeki sembollerde sinyal taraması yapabilirsiniz.
+<img width="1846" height="981" alt="image1" src="https://github.com/user-attachments/assets/2364d37d-8ce5-47c6-a794-1f6db7dbb1cd" />
+<img width="1846" height="981" alt="image2" src="https://github.com/user-attachments/assets/ef75d72e-ff3e-4b1c-9186-0cbfd5c03c00" />
+<img width="1844" height="979" alt="image3" src="https://github.com/user-attachments/assets/89904d80-a0b1-454e-afc3-7174964ee463" />
+
+Pine Script v6 grafik ve indikatör çalışma ortamı. Matriks (Ziraat), üzerinden fiyat grafikleri görüntüleyebilir; Pine Script kodlarını düzenleyip çalıştırabilir ve izleme listelerindeki sembollerde sinyal taraması yapabilirsiniz.
 
 # Gereksinimler (ÖNEMLİ)
 Canlı veri için ziraat borsa hesabınızın olması gerekir, veriyi ziraat

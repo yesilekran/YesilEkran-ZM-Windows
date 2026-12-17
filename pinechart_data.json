@@ -1,0 +1,15 @@
+{
+ "app": "PineChart",
+ "version": 1,
+ "savedAt": 1797013865604,
+ "data": {
+  "pc_cur": "\"e:Örnek: SMA + EMA (overlay)\"",
+  "pc_inds": "[{\"id\":1,\"code\":\"//@version=6\\nindicator(\\\"SMA + EMA\\\", overlay=true)\\nlen1 = input.int(20, \\\"SMA uzunluğu\\\", minval=1)\\nlen2 = input.int(50, \\\"EMA uzunluğu\\\", minval=1)\\nsrc = input.source(close, \\\"Kaynak\\\")\\ncol1 = input.color(color.orange, \\\"SMA rengi\\\")\\n\\nsma = ta.sma(src, len1)\\nema = ta.ema(src, len2)\\nplot(sma, \\\"SMA\\\", color=col1, linewidth=2)\\nplot(ema, \\\"EMA\\\", color=color.blue, linewidth=2)\\n\\nup = ta.crossover(sma, ema)\\ndn = ta.crossunder(sma, ema)\\nplotshape(up, \\\"Al\\\", style=shape.triangleup, location=location.belowbar, color=color.green, size=size.small, text=\\\"AL\\\")\\nplotshape(dn, \\\"Sat\\\", style=shape.triangledown, location=location.abovebar, color=color.red, size=size.small, text=\\\"SAT\\\")\\nbgcolor(sma > ema ? color.new(color.green, 92) : color.new(color.red, 92))\\n\",\"inputs\":{},\"hidden\":true,\"name\":\"SMA + EMA\",\"overlay\":true,\"srcName\":\"\",\"style\":{}},{\"id\":2,\"code\":\"//@version=6\\nindicator(\\\"RSI\\\", overlay=false)\\nlen = input.int(14, \\\"Uzunluk\\\", minval=1)\\nupper = input.int(70, \\\"Aşırı alım\\\")\\nlower = input.int(30, \\\"Aşırı satım\\\")\\nr = ta.rsi(close, len)\\nplot(r, \\\"RSI\\\", color=color.purple, linewidth=2)\\np1 = hline(upper, \\\"Üst\\\", color=color.gray)\\np2 = hline(lower, \\\"Alt\\\", color=color.gray)\\nhline(50, \\\"Orta\\\", color=color.new(color.gray, 60), linestyle=hline.style_dotted)\\nbgcolor(r > upper ? color.new(color.red, 85) : r < lower ? color.new(color.green, 85) : na)\\n\",\"inputs\":{},\"hidden\":false,\"name\":\"RSI\",\"overlay\":false,\"srcName\":\"\",\"style\":{}}]",
+  "pc_wl_custom": "{\"Deneme\":[\"KRSTL\",\"KATMR\"]}",
+  "pc_wl": "true",
+  "pc_wl_grp": "\"u:Deneme\"",
+  "pc_sym": "\"KRSTL\"",
+  "pc_side": "false",
+  "pc_wl_cur": "\"KRSTL\""
+ }
+}

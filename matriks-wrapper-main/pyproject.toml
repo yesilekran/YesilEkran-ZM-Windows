@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matriks-wrapper"
+version = "0.1.0"
+description = "Client for the Ziraat Yatırım Matriks Web Trader real-time feed (MQTT 3.1 over WebSocket + Protocol Buffers), with interactive in-app (WebView2) CAPTCHA/OTP login and auto JWT refresh."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Abdil" }]
+keywords = ["bist", "matriks", "mqtt", "protobuf", "market-data", "viop", "trading"]
+
+dependencies = [
+    "websockets>=12",
+    "protobuf>=4",
+    "requests>=2.31",
+    "pywebview>=5.3; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+dev = ["grpcio-tools>=1.60"]     # regenerate proto -> src/matriks_wrapper/proto/matriks_pb2.py
+redis = ["redis>=5"]
+
+[project.scripts]
+matriks-login = "matriks_wrapper.login:main"          # one-off remote login
+matriks-symbols = "matriks_wrapper.symbols:main"      # symbol master sanity check
+
+[project.urls]
+Documentation = "https://github.com/your-org/matriks-wrapper/tree/main/docs"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+matriks_wrapper = ["proto/*.py"]
